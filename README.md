@@ -11,11 +11,12 @@ My academic focus lies in **theoretical and mathematical physics**—particularl
 ## Current Research
 
 - **Bachelor's Thesis — Kerr Solution in General Relativity** *(IGFAE, USC · supervised by Dr. Anxo Fariña Biasi)*: Analytical and computational approaches to deriving the Kerr metric from Einstein's vacuum field equations.
-- **Rare Decay Study: $K_S^0 \to \pi\pi\mu\mu$** *(IGFAE, USC · supervised by Dr. Xabier Cid Vidal & Dr. Miguel Fernández)*: Signal–background discrimination on simulated LHCb datasets using kinematic and topological observables, boosted decision trees (`scikit-learn`), and statistical modeling (`zfit`).
 
 ---
 
-## Selected Repositories
+## Selected Projects
+
+### Public Repositories
 
 | Repository | Focus | Stack |
 | :--- | :--- | :--- |
@@ -25,6 +26,10 @@ My academic focus lies in **theoretical and mathematical physics**—particularl
 | [**`marhare.github.io`**](https://github.com/Marhare/marhare.github.io) | Personal academic website, CV, and research notebook. | Quarto, HTML/CSS |
 
 *Earlier visual and algorithmic projects:* [`Mandelbrot-Visualization`](https://github.com/Marhare/Mandelbrot-Visualization) (Mandelbrot, Julia, and Dragon fractals) · [`Dijkstra-algorithm`](https://github.com/Marhare/Dijkstra-algorithm) (interactive weighted-grid pathfinding in Pygame).
+
+### Research Projects
+
+- **Rare Decay Study: $K_S^0 \to \pi\pi\mu\mu$** *(2026 · IGFAE, USC · supervised by Dr. Xabier Cid Vidal & Dr. Miguel Fernández)*: Signal–background discrimination on simulated LHCb datasets using kinematic and topological observables, boosted decision trees (`scikit-learn`), and statistical modeling (`zfit`).
 
 ---
 
